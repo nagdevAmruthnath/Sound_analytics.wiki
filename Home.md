@@ -1,0 +1,1 @@
+Here is a simple code to build a model to classify different animal sounds. More information and working can be found [here](https://iamnagdev.wordpress.com/2018/01/02/sound-analytics-in-r-for-animal-sound-classification-using-vector-machine/#more-491). 
